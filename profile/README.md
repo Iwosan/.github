@@ -2,7 +2,7 @@
 
 **Iwosan** (Yoruba for *healing*) is a healthcare marketplace built on the Stellar network.
 
-Hospitals, clinics, pharmacies, traditional medicine practitioners and patients use Iwosan to:
+Hospitals, clinics, pharmacies, traditional medicine practitioners, patients and more use Iwosan to:
 
 - **Buy, sell and rent medical equipment**, from wheelchairs to oxygen concentrators
 - **Buy orthodox and native drugs**, each verified by its regulatory number
